@@ -9,6 +9,10 @@
   --line: #eddde1;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
 *, *::before, *::after { box-sizing: border-box; }
 body, h1, h2, h3, p, figure, ul { margin: 0; }
 a { color: inherit; }
@@ -156,6 +160,14 @@ input[aria-invalid="true"] { border-color: #a21d3b; }
 .confirmation-icon { display: inline-grid; width: 3rem; aspect-ratio: 1; margin-bottom: .8rem; place-items: center; border-radius: 50%; background: #f9dce7; color: var(--accent); font-size: 1.5rem; font-weight: 800; }
 .confirmation h2 { margin-bottom: .5rem; font-size: 1.8rem; }
 .confirmation p { margin-bottom: 1.3rem; color: var(--muted); }
+
+.faq { max-width: 58rem; padding-block: clamp(2rem, 5vw, 3.75rem); border-top: 1px solid var(--line); }
+.faq h2 { font-size: clamp(1.9rem, 4vw, 2.75rem); }
+.faq dl { margin: 1.5rem 0 0; }
+.faq dl > div { padding-block: 1rem; border-bottom: 1px solid var(--line); }
+.faq dt { margin-bottom: .3rem; font-weight: 750; }
+.faq dd { margin: 0; color: var(--muted); }
+.faq a { color: var(--accent); }
 
 .site-footer { min-height: 5rem; padding-block: 1rem; border-top: 1px solid var(--line); }
 .site-footer p { color: var(--muted); font-size: .875rem; text-align: right; }
