@@ -33,10 +33,10 @@ form.addEventListener('submit', (event) => {
   nameField.readOnly = emailField.readOnly = true;
   form.setAttribute('aria-busy', 'true');
   progress.textContent = 'Submitting…';
+  window.dataLayer.push({event: "generate_lead", plan: "starter"})
 
   // shortcut: simulate processing for the demo, replace the timer with a lead request when collecting signups.
   setTimeout(() => {
-    window.dataLayer.push({event: "generate_lead", plan: "starter"})
     form.reset();
     nameField.readOnly = emailField.readOnly = false;
     submitButton.textContent = 'Sign up';
@@ -44,7 +44,7 @@ form.addEventListener('submit', (event) => {
     form.removeAttribute('aria-busy');
     progress.textContent = '';
     confirmation.showModal();
-  }, 1200);
+  }, 600);
 });
 
 confirmation.addEventListener('close', () => submitButton.focus());
