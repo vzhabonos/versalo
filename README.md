@@ -6,4 +6,4 @@ Open `dist/index.html` in a browser or run `python3 -m http.server 8000 --direct
 
 Run the signup logic check with `node --test tests/signup.test.cjs`.
 
-Deploy `dist/` as the site root. When changing hosts, update the canonical URL and the absolute `og:image` URL in `dist/index.html` to use the new production origin.
+Deploy from the repository root with `npx wrangler deploy` so Cloudflare loads the Worker as well as `dist/`. The Worker writes absolute canonical and Open Graph image URLs into the HTML using the requested domain. Use `npx wrangler dev` to test that behavior locally.
