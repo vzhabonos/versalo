@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9f6">
+  <title>Versalo | One-click translation for Shopify</title>
+  <meta name="description" content="Translate your Shopify store into 30 languages in one click. Give shoppers product details in their language with Versalo Starter for $19/month.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sell in 30 languages by Friday | Versalo">
+  <meta property="og:description" content="Translate your Shopify store into 30 languages in one click with Versalo Starter for $19/month.">
+  <meta property="og:image" content="https://versalo-storefront.versatilefrog128.chatgpt.site/social.jpg">
+  <meta property="og:image:alt" content="Versalo — Sell in 30 languages by Friday">
+  <link rel="canonical" href="https://versalo-storefront.versatilefrog128.chatgpt.site/">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script src="signup.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">✿</span>versalo<span class="brand-period">.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#benefits">Benefits</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <a class="button button-outline" href="#signup">Get started</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap hero" aria-labelledby="headline">
+      <div class="hero-copy">
+        <p class="eyebrow">For Shopify store owners</p>
+        <h1 id="headline">Sell in 30 languages <em>by Friday</em></h1>
+        <p class="lede">Translate your Shopify store in one click. Give shoppers around the world a storefront in their own language.</p>
+        <a class="button" href="#signup">Get started</a>
+        <p class="hero-price">Starter plan · $19/month</p>
+      </div>
+
+      <figure class="example">
+        <div class="example-art" aria-hidden="true">
+          <div class="storefront">
+            <div class="browser-bar"><span></span><span></span><span></span></div>
+            <div class="store-nav"><strong>sunday coffee</strong><span>FR · Français</span></div>
+            <div class="store-photo">
+              <img src="coffee.webp" width="640" height="400" alt="" fetchpriority="high">
+              <div class="store-copy" lang="fr"><span>CAFÉ DE SPÉCIALITÉ</span><strong>Bonjour,<br>les matins.</strong></div>
+            </div>
+            <div class="store-bottom"><span></span><span></span><span></span></div>
+          </div>
+          <div class="language-card">
+            <div><span class="language-icon">あ</span><strong>Store languages</strong></div>
+            <ul>
+              <li><span class="language-code">FR</span> Français <span class="language-check">✓</span></li>
+              <li><span class="language-code">ES</span> Español <span class="language-check">✓</span></li>
+              <li><span class="language-code">DE</span> Deutsch <span class="language-check">✓</span></li>
+            </ul>
+          </div>
+        </div>
+        <figcaption>A sample storefront translated into French</figcaption>
+      </figure>
+    </section>
+
+    <section class="benefits" id="benefits" aria-labelledby="benefits-title">
+      <div class="wrap">
+        <h2 id="benefits-title">One store, more ways to shop</h2>
+        <div class="benefit-grid">
+          <article>
+            <span class="benefit-icon icon-pink" aria-hidden="true">✦</span>
+            <h3>Translate in one click</h3>
+            <p>Make your Shopify store available in 30 languages with a single click.</p>
+          </article>
+          <article>
+            <span class="benefit-icon icon-lilac" aria-hidden="true">Aa</span>
+            <h3>Help shoppers buy with confidence</h3>
+            <p>Let customers read product details in a language they know before they buy.</p>
+          </article>
+          <article>
+            <span class="benefit-icon icon-peach" aria-hidden="true">⊕</span>
+            <h3>Reach new markets with the same store</h3>
+            <p>Give shoppers in more countries a way to browse the catalog you already run.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap pricing" id="pricing" aria-labelledby="plan-title">
+      <div class="pricing-card">
+        <div class="plan">
+          <p class="eyebrow">Versalo pricing</p>
+          <h2 id="plan-title">Starter</h2>
+          <p class="price"><strong>$19</strong><span>/month</span></p>
+          <p>One-click translation into 30 languages for your Shopify store.</p>
+        </div>
+        <div class="signup" id="signup">
+          <h3>Sign up for Starter</h3>
+          <form aria-label="Sign up for Starter" id="signup-form">
+            <label for="name">Name</label>
+            <input id="name" name="name" autocomplete="name" placeholder="Jane Smith" required aria-describedby="name-error">
+            <p class="field-error" id="name-error" aria-live="polite"></p>
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="jane@example.com" required aria-describedby="email-error">
+            <p class="field-error" id="email-error" aria-live="polite"></p>
+
+            <button class="button" type="submit" disabled>Sign up</button>
+            <noscript><p>Turn on JavaScript to try the signup form.</p></noscript>
+          </form>
+          <p class="visually-hidden" id="signup-progress" role="status"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="confirmation" id="signup-confirmation" aria-labelledby="confirmation-title" aria-describedby="confirmation-message">
+    <span class="confirmation-icon" aria-hidden="true">✓</span>
+    <h2 id="confirmation-title">Signup complete</h2>
+    <p id="confirmation-message">Thanks! Your demo signup is complete.</p>
+    <form method="dialog">
+      <button class="button" autofocus>Done</button>
+    </form>
+  </dialog>
+
+  <footer class="site-footer wrap">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">✿</span>versalo<span class="brand-period">.</span></a>
+    <p>Versalo is a fictional product.</p>
+  </footer>
+</body>
+</html>
